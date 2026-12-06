@@ -1,0 +1,20 @@
+{
+  "name": "piecewise_rational",
+  "package": "piecewise-rational",
+  "version": "1.0.0",
+  "title": "مكتبة piecewise_rational — مكتبة piecewise_rational للغة APL للغة APL",
+  "description": "مكتبة piecewise_rational للغة APL. كلمات عربية للغة APL تلف حزمة piecewise_rational.",
+  "entry": "piecewise_rational_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "piecewise-rational"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "piecewise_rational"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-piecewise_rational"
+}
